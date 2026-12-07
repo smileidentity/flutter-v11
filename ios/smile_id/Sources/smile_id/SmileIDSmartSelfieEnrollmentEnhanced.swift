@@ -131,5 +131,6 @@ struct EnhancedSelfieEnrollmentRootView: View {
                 delegate: delegate
             )
         }
+        .navigationViewStyle(StackNavigationViewStyle())
     }
 }

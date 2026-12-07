@@ -70,7 +70,7 @@ class SmileIDBiometricKYC : NSObject, FlutterPlatformView, BiometricKycResultDel
             consentInformation: consentInformation,
             delegate: self
         )
-        let navView = NavigationView{screen}
+        let navView = NavigationView{screen}.navigationViewStyle(StackNavigationViewStyle())
         _childViewController = embedView(navView, in: _view, frame: frame)
     }
     

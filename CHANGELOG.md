@@ -4,6 +4,7 @@
 
 ### Fixed
 * Fixed Android builds failing on AGP 9, the default from Flutter 3.50, with a `sourceSets` class cast error.
+* Fixed SmileID screens showing in a narrow sidebar on iPad instead of full screen.
 
 ### 11.2.15 - November 27, 2026
 
