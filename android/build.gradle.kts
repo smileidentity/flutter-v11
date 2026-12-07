@@ -71,11 +71,6 @@ android {
         }
     }
 
-    sourceSets {
-        sourceSets["main"].java.srcDirs("src/main/kotlin")
-        sourceSets["test"].java.srcDirs("src/test/kotlin")
-    }
-
     lint {
         disable.add("NullSafeMutableLiveData")
     }
