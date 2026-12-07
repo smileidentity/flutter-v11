@@ -1,5 +1,10 @@
 # Release Notes
 
+### Unreleased
+
+### Fixed
+* Fixed Android builds failing on AGP 9, the default from Flutter 3.50, with a `sourceSets` class cast error.
+
 ### 11.2.15 - November 27, 2026
 
 ### Fixed
