@@ -47,7 +47,7 @@ class SmileIDDocumentVerification : NSObject, FlutterPlatformView, DocumentVerif
             extraPartnerParams: args["extraPartnerParams"] as? [String: String] ?? [:],
             delegate: self
         )
-        let navView = NavigationView{screen}
+        let navView = NavigationView{screen}.navigationViewStyle(StackNavigationViewStyle())
         _childViewController = embedView(navView, in: _view, frame: frame)
     }
 

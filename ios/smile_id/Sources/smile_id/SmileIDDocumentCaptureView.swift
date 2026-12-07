@@ -91,7 +91,9 @@ struct SmileIDDocumentRootView: View {
                 onError: didError,
                 onSkip: onSkip
             ).preferredColorScheme(.light)
-        }.padding()
+        }
+        .navigationViewStyle(StackNavigationViewStyle())
+        .padding()
     }
 
     func onConfirmed(data: Data) {

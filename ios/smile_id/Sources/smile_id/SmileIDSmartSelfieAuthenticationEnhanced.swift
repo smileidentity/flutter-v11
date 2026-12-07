@@ -112,5 +112,6 @@ struct EnhancedSelfieAuthenticationRootView: View {
                 delegate: delegate
             )
         }
+        .navigationViewStyle(StackNavigationViewStyle())
     }
 }

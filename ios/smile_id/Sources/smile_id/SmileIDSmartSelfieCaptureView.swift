@@ -95,6 +95,7 @@ struct SmileIDRootView: View {
             selfieCaptureScreen
                 .preferredColorScheme(.light)
         }
+        .navigationViewStyle(StackNavigationViewStyle())
     }
 
     private var selfieCaptureScreen: some View {
